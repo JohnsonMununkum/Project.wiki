@@ -1,0 +1,3 @@
+![menu](https://github.com/JohnsonMununkum/Project/assets/127847132/976df13d-907e-4799-8cfb-a24d10b00a21)
+When you click on the meu button on the top left you can direct the user to other pages in the app like the news page and the nominations page .
+you will see that the home page cannot be clicked as the player is already on that page this will be the same throughout the app whether on the news page or nominations page. you will not be able to click on the page you are currently on.
